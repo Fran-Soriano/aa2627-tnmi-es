@@ -1,15 +1,15 @@
 
 // E2. Poesia concreta generativa
 //
-// MAKE GOOD THINGS HAPPEN
+// Testo: testo proprio («MAKE GOOD THINGS HAPPEN»)
+// Font: Sigana Condensed, https://www.dafont.com/sigana.font
+// Composizione: nove righe di parole ripetute che scorrono in direzioni
+// alternate; dimensione, intersezioni e pause cambiano nel tempo e col mouse.
 //
-// Font: Sigana Condensed
 // Canvas: 800 x 600
 //
 // Parole rosso fucsia.
 // Intersezioni fra righe diverse: arancione.
-// Animazione autonoma, interazione mouse,
-// rimpicciolimento lento e pause ritmiche.
 
 // ==========================================
 // PARAMETRI
